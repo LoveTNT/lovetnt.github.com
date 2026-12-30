@@ -1,0 +1,22 @@
+Orca  Mira 
+ Orca 里积攒的经验，套用到 Mira 里也是完全 OK，效率反而更高。而且以前在 Orca 里的仓库、Worktree 和历史会话也能一键只读导进来
+1、给每个 Agent 分配一个独立的“办公室”，然后让你坐在总控台前面统一调度。
+Orca 官方文档：https://orca.dev
+GitHub：https://github.com/stablyai/orca
+
+hindsight  AI记忆管理
+https://github.com/hindsightai/hindsight
+
+Archify 
+https://github.com/hindsightai/hindsight
+可以将项目架构转化成直观、可交互的图，帮助你快速建立对项目的整体认知。
+几个比较实用的点：
+①【快速生成架构图】： 自动梳理项目模块和依赖关系，不用自己一点点画图。
+②【支持交互探索】： 可以搜索节点、追踪模块关系，进一步了解具体实现。（效果参考P2）
+③【对新手很友好】： 先看整体，再深入细节，学习源码也会更有方向。
+
+https://github.com/DeadInternetStudios/100x-engineer-skill
+100x 是 Cursor 前工程师开发的一项技能，它可以将提示信息转化为经过形式化验证、可用于生产环境的代码。
+
+趋势抓取
+https://github.com/zhuyansen/new-term-radar
